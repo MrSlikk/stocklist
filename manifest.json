@@ -1,0 +1,15 @@
+{
+  "name": "Supermarket StockList",
+  "short_name": "StockList",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6d2.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ]
+}

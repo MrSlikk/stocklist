@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="theme-color" content="#1e293b" />
+    <title>stockList</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>stockList</h1>
+        <span id="status" class="status">جاري الاتصال...</span>
+      </div>
+      <button id="clearBtn" class="btn-danger" disabled>
+        حذف المشتراة (0)
+      </button>
+    </header>
+
+    <main>
+      <form id="addForm" class="add-card">
+        <select id="categoryInput" required></select>
+        <div class="input-row">
+          <input
+            id="nameInput"
+            type="text"
+            placeholder="اسم الصنف (مثال: كرتون سنيكرز)"
+            required
+            autocomplete="off"
+          />
+          <input
+            id="qtyInput"
+            type="text"
+            placeholder="الكمية"
+            class="qty-input"
+            autocomplete="off"
+          />
+        </div>
+        <button type="submit" class="btn-primary">إضافة للقائمة</button>
+      </form>
+
+      <form id="categoryForm" class="cat-form">
+        <input
+          id="newCategoryInput"
+          type="text"
+          placeholder="إضافة قسم جديد..."
+          required
+          autocomplete="off"
+        />
+        <button type="submit" class="btn-secondary">+ قسم</button>
+      </form>
+
+      <div id="filterBar" class="filter-bar"></div>
+
+      <div id="listContainer" class="list-container">
+        <p class="empty-state">جاري تحميل الأصناف...</p>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
